@@ -3352,5 +3352,84 @@
    ]
   },
   "featured": []
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "total": 8,
+  "groups": {
+   "国务院": [
+    {
+     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+     "meta": "国务院-最新政策 · 2026-12-15"
+    },
+    {
+     "title": "生产安全事故隐患排查治理条例",
+     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+     "meta": "国务院-最新政策 · 2026-12-15"
+    }
+   ],
+   "广东省发改委": [
+    {
+     "title": "关于世界银行贷款广东省农产品质量安全提升（示范）项目（工程建设部分）初步设计概算的批复",
+     "url": "https://drc.gd.gov.cn/gkmlpt/content/4/4994/post_4994073.html",
+     "meta": "广东-政务公开 · 2026-12-15"
+    },
+    {
+     "title": "关于市场监管检验检测仪器设备更新项目（重点工业产品监管领域）项目初步设计概算的批复",
+     "url": "https://drc.gd.gov.cn/gkmlpt/content/4/4994/post_4994058.html",
+     "meta": "广东-政务公开 · 2026-12-15"
+    },
+    {
+     "title": "人工智能应用典型案例之九：AI+生物制药",
+     "url": "https://drc.gd.gov.cn/gkmlpt/content/4/4993/post_4993915.html",
+     "meta": "广东-政务公开 · 2026-12-15"
+    }
+   ],
+   "广东省住建厅": [
+    {
+     "title": "省住房城乡建设厅在第十四届广东省“先锋杯”工作创新赛中喜获佳绩",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/4/4994/post_4994283.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-15"
+    },
+    {
+     "title": "广东省代表团在第二届全国住房城乡建设行业职业技能大赛中斩获团体第三名",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/4/4994/post_4994261.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-15"
+    },
+    {
+     "title": "广东省住房和城乡建设厅关于2027年中央财政提前下达农村危房改造补助资金分配方案的公示",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/4/4993/post_4993840.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-14"
+    }
+   ]
+  },
+  "featured": [
+   {
+    "title": "超长期特别国债支持\"两重\"建设、\"两新\"工作!明年财政政策将...",
+    "url": "https://finance.sina.com.cn/money/future/indu/2026-12-14/doc-inkczzwt3118495.shtml",
+    "meta": "新浪财经"
+   },
+   {
+    "title": "央行明确综合运用降准降息,财政部加码超长期特别国债,发改委强化...",
+    "url": "https://finance.eastmoney.com/a/202612143954631321.html",
+    "meta": "东方财富网"
+   },
+   {
+    "title": "重大工程密集推进叠加超八千亿资金下达,建材施工需求进入实质释放...",
+    "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeannk4034702.shtml",
+    "meta": "新浪财经"
+   },
+   {
+    "title": "国家发展改革委紧急安排1亿元中央预算内投资支持甘肃会宁5.8级地震...",
+    "url": "https://www.zgm.cn/content/6b1f88799a784",
+    "meta": "自贡网"
+   },
+   {
+    "title": "国家发展改革委紧急安排1亿元中央预算内投资支持甘肃会宁5.8级地震...",
+    "url": "https://www.hebtv.com/19/19js/zx/tt/12644041.shtml",
+    "meta": "河北网络电视台"
+   }
+  ]
  }
 }
