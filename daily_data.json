@@ -3700,5 +3700,48 @@
     "meta": "东方财富网"
    }
   ]
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "total": 7,
+  "groups": {
+   "发改委": [
+    {
+     "title": "关于印发《集装箱铁水联运高质量发展行动方案》的通知(发改基础〔2026〕1696号)",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410721.html",
+     "meta": "发改委-政策发布通知 · 2026-12-21"
+    }
+   ],
+   "住建部": [
+    {
+     "title": "住房城乡建设部办公厅关于印发传统村落保护利用可复制经验清单（第四批）的通知",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_f01f9fc0bed94e8cb82806f21df362dc.html",
+     "meta": "住建部-政策库 · 2026-12-18"
+    },
+    {
+     "title": "住房城乡建设部办公厅关于做好2027年城乡建设统计工作的通知",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_59dde4f6687f4f41849092e75b3d6a32.html",
+     "meta": "住建部-政策库 · 2026-12-16"
+    },
+    {
+     "title": "住房城乡建设部办公厅关于优化一级造价工程师注册办理有关事项的通知",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_184f43cd854a4b60a1582343f48b1335.html",
+     "meta": "住建部-政策库 · 2026-12-16"
+    }
+   ],
+   "广东省发改委": [
+    {
+     "title": "广东省发展改革委关于延长新能源汽车向电网放电上网电价政策的通知",
+     "url": "https://drc.gd.gov.cn/ywtz/content/post_5007778.html",
+     "meta": "广东-业务通知 · 2026-12-21"
+    },
+    {
+     "title": "关于市场监管检验检测仪器设备更新项目（特种设备监管领域）初步设计概算的批复",
+     "url": "https://drc.gd.gov.cn/gkmlpt/content/5/5006/post_5006947.html",
+     "meta": "广东-政务公开 · 2026-12-17"
+    }
+   ]
+  },
+  "featured": []
  }
 }
