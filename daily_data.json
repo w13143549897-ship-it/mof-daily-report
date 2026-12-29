@@ -4248,5 +4248,91 @@
     "meta": "同花顺"
    }
   ]
+ },
+ "2026-12-30": {
+  "date": "2026-12-30",
+  "total": 16,
+  "groups": {
+   "财政部": [
+    {
+     "title": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+     "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
+     "meta": "财政部政策发布 · 2026-12-29"
+    }
+   ],
+   "发改委": [
+    {
+     "title": "关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+     "meta": "发改委-政策发布通知 · 2026-12-29"
+    },
+    {
+     "title": "国家发展改革委有关负责同志就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/..jd/jd/202612/t20261229_1410922.html",
+     "meta": "发改委-政策发布通知 · 2026-12-29"
+    },
+    {
+     "title": "一图读懂 | 2027年“两新”政策",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/..jd/zctj/202612/t20261229_1410921.html",
+     "meta": "发改委-政策发布通知 · 2026-12-29"
+    }
+   ],
+   "教育部": [
+    {
+     "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+     "url": "http://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261229_1464353.html",
+     "meta": "教育部中央文件 · 2026-12-29"
+    },
+    {
+     "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+     "url": "http://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261229_1464351.html",
+     "meta": "教育部中央文件 · 2026-12-29"
+    }
+   ],
+   "住建部": [
+    {
+     "title": "住房城乡建设部关于2026年第五十一批一级建造师注册人员名单的公告",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_8d7634b37c4d4384bb3bc4448df07304.html",
+     "meta": "住建部-政策库 · 2026-12-25"
+    },
+    {
+     "title": "住房城乡建设部关于核准房地产开发一级资质企业名单的公告",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_c194cd34b77349d1b572ae47e80005a3.html",
+     "meta": "住建部-政策库 · 2026-12-25"
+    },
+    {
+     "title": "住房城乡建设部办公厅关于同意开展房屋市政工程数字化监管、智慧工地试点的函",
+     "url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_e97eb128a6a746ea99ae05a6f4b6db4f.html",
+     "meta": "住建部-政策库 · 2026-12-24"
+    }
+   ],
+   "广东省发改委": [
+    {
+     "title": "广东省发展改革委关于发布《广东省中试平台对外开放服务手册（2026年版）》的通知",
+     "url": "https://drc.gd.gov.cn/ywtz/content/post_5011354.html",
+     "meta": "广东-业务通知 · 2026-12-29"
+    }
+   ],
+   "广东省财政厅": [
+    {
+     "title": "广东省财政厅关于公布广东省第六期高端会计人才培养选拔面试入围名单及面试安排的通知",
+     "url": "https://czt.gd.gov.cn/gkmlpt/content/5/5011/post_5011168.html",
+     "meta": "广东财政厅-信息公开 · 2026-12-28"
+    }
+   ],
+   "广东省住建厅": [
+    {
+     "title": "广东2026年新开工改造老旧小区2000个",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5011/post_5011191.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-29"
+    },
+    {
+     "title": "广东以“城市更新合伙人”机制拓展投资合作新空间",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5010/post_5010256.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-26"
+    }
+   ]
+  },
+  "featured": []
  }
 }
