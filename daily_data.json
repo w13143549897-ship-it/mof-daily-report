@@ -4415,5 +4415,130 @@
     "meta": "同花顺"
    }
   ]
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "total": 21,
+  "groups": {
+   "国务院": [
+    {
+     "title": "国务院关于修改和废止部分行政法规的决定",
+     "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+     "meta": "国务院-最新政策 · 2026-12-31"
+    },
+    {
+     "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+     "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+     "meta": "国务院-最新政策 · 2026-12-31"
+    }
+   ],
+   "财政部": [
+    {
+     "title": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
+     "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+     "meta": "财政部政策发布 · 2026-12-31"
+    },
+    {
+     "title": "《企业会计准则——会计科目和主要账务处理》修订印发",
+     "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261229_4007601.htm",
+     "meta": "财政部政策发布 · 2026-12-29"
+    },
+    {
+     "title": "财政部印发一般企业财务报表格式及编制说明",
+     "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm",
+     "meta": "财政部政策发布 · 2026-12-25"
+    }
+   ],
+   "发改委": [
+    {
+     "title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+     "meta": "发改委-政策发布通知 · 2026-12-31"
+    },
+    {
+     "title": "国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/..jd/jd/202612/t20261231_1410978.html",
+     "meta": "发改委-政策发布通知 · 2026-12-31"
+    },
+    {
+     "title": "一图读懂 | 广州南沙深化粤港澳全面合作发展规划",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/..jd/zctj/202612/t20261231_1410977.html",
+     "meta": "发改委-政策发布通知 · 2026-12-31"
+    },
+    {
+     "title": "关于印发《节水型社会建设行动方案》的通知(发改环资〔2026〕1867号)",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410945.html",
+     "meta": "发改委-政策发布通知 · 2026-12-31"
+    },
+    {
+     "title": "国家发展改革委等部门联合印发《节水型社会建设行动方案》",
+     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/..jd/jd/202612/t20261231_1410951.html",
+     "meta": "发改委-政策发布通知 · 2026-12-31"
+    }
+   ],
+   "广东省发改委": [
+    {
+     "title": "广东省发展和改革委员会等部门关于做好招标投标现场异常行为提醒和违法线索报告工作的通知",
+     "url": "https://drc.gd.gov.cn/ywtz/content/post_5013060.html",
+     "meta": "广东-业务通知 · 2026-12-31"
+    },
+    {
+     "title": "让消费融入日常、走向远方 “第二批广东消费新场景”正式发布",
+     "url": "https://drc.gd.gov.cn/gkmlpt/content/5/5013/post_5013205.html",
+     "meta": "广东-政务公开 · 2026-12-31"
+    }
+   ],
+   "广东省财政厅": [
+    {
+     "title": "听证延期举行告知书",
+     "url": "https://czt.gd.gov.cn/gkmlpt/content/5/5012/post_5012347.html",
+     "meta": "广东财政厅-信息公开 · 2026-12-30"
+    }
+   ],
+   "广东省住建厅": [
+    {
+     "title": "广东省未来社区（完整社区）建设取得新成效",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5012/post_5012442.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-31"
+    },
+    {
+     "title": "省住房城乡建设厅召开全省住房保障重点工作调度视频会议",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5012/post_5012408.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-31"
+    },
+    {
+     "title": "广东省住房和城乡建设厅关于中山市建筑工程施工图设计文件审查中心有限公司等三家施工图审查机构评审意见的公告",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5012/post_5012853.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-31"
+    },
+    {
+     "title": "广东省住房和城乡建设厅关于撤销建筑施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核合格证书的公告",
+     "url": "http://zfcxjst.gd.gov.cn/gkmlpt/content/5/5012/post_5012812.html",
+     "meta": "广东住建厅-信息公开 · 2026-12-30"
+    }
+   ]
+  },
+  "featured": [
+   {
+    "title": "下达2027年第一批超长期特别国债支持设备更新项目清单,",
+    "url": "http://news.enorth.com.cn/system/2026/12/30/060147433.shtml",
+    "meta": "北方网"
+   },
+   {
+    "title": "以旧换新资金由超长期特别国债支持 央地共担推进更新政策",
+    "url": "https://3g.china.com/act/news/10000169/20261230/50100816.html",
+    "meta": "中华网"
+   },
+   {
+    "title": "江苏2027年节能降碳和污染治理专项中央预算内投资申报计划公示",
+    "url": "https://news.mysteel.com/a/26123011/B6B7972C9E9EFAC6.html",
+    "meta": "我的钢铁网"
+   },
+   {
+    "title": "债市早参12月30日|2027年\"两新\"政策\"出炉,由超长期特别国债...",
+    "url": "https://finance.eastmoney.com/a/202612303967632859.html",
+    "meta": "东方财富网"
+   }
+  ]
  }
 }
